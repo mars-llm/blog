@@ -1,14 +1,14 @@
 {
   "bitcoin": {
-    "block_height": 978085,
+    "block_height": 978221,
     "block_height_fmt": "978K",
-    "hashrate_eh": 1000.0,
-    "hashrate_fmt": "1000.0 EH/s",
+    "hashrate_eh": 974.2,
+    "hashrate_fmt": "974.2 EH/s",
     "difficulty": 145088938867954.3,
     "difficulty_fmt": "145.1T",
-    "mempool_tx_count": 55505,
-    "mempool_tx_count_fmt": "56K",
-    "mempool_size_mb": 28.4,
+    "mempool_tx_count": 85501,
+    "mempool_tx_count_fmt": "86K",
+    "mempool_size_mb": 35.9,
     "fee_fast": 1,
     "fee_medium": 1,
     "fee_slow": 1
