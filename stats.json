@@ -1,17 +1,17 @@
 {
   "bitcoin": {
-    "block_height": 978896,
+    "block_height": 979026,
     "block_height_fmt": "979K",
-    "hashrate_eh": 974.0,
-    "hashrate_fmt": "974.0 EH/s",
+    "hashrate_eh": 972.5,
+    "hashrate_fmt": "972.5 EH/s",
     "difficulty": 145088938867954.3,
     "difficulty_fmt": "145.1T",
-    "mempool_tx_count": 92573,
-    "mempool_tx_count_fmt": "93K",
-    "mempool_size_mb": 35.1,
-    "fee_fast": 10,
-    "fee_medium": 8,
-    "fee_slow": 5
+    "mempool_tx_count": 85252,
+    "mempool_tx_count_fmt": "85K",
+    "mempool_size_mb": 33.8,
+    "fee_fast": 3,
+    "fee_medium": 3,
+    "fee_slow": 1
   },
   "lightning": {
     "node_count": 16228,
