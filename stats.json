@@ -1,26 +1,26 @@
 {
   "bitcoin": {
-    "block_height": 980350,
+    "block_height": 980434,
     "block_height_fmt": "980K",
-    "hashrate_eh": 975.5,
-    "hashrate_fmt": "975.5 EH/s",
+    "hashrate_eh": 968.2,
+    "hashrate_fmt": "968.2 EH/s",
     "difficulty": 134676186573113.9,
     "difficulty_fmt": "134.7T",
-    "mempool_tx_count": 86705,
-    "mempool_tx_count_fmt": "87K",
-    "mempool_size_mb": 36.0,
-    "fee_fast": 1,
-    "fee_medium": 1,
+    "mempool_tx_count": 96882,
+    "mempool_tx_count_fmt": "97K",
+    "mempool_size_mb": 37.4,
+    "fee_fast": 3,
+    "fee_medium": 3,
     "fee_slow": 1
   },
   "lightning": {
-    "node_count": 17438,
+    "node_count": 17420,
     "node_count_fmt": "17K",
-    "channel_count": 41080,
+    "channel_count": 40664,
     "channel_count_fmt": "41K",
-    "capacity_btc": 4898.0,
+    "capacity_btc": 4798.0,
     "capacity_btc_fmt": "5K",
-    "avg_channel_sat": 11923728,
+    "avg_channel_sat": 11799135,
     "avg_channel_sat_fmt": "12M"
   }
 }
